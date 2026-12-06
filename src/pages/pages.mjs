@@ -693,8 +693,8 @@ npm test</code></pre>
         <p>Add the following directive to your site's <code>robots.txt</code> file to disallow all crawling:</p>
         <pre><code>User-agent: WebRebuilderBot
 Disallow: /</code></pre>
-        <h2>Content-Signal Directives</h2>
-        <p>WebRebuilder parses <code>Content-Signal</code> directives in <code>robots.txt</code> (for example, <code>Content-Signal: ai-train=no, ai-input=no</code>). When a site signals that content must not be used for AI analysis or reconstruction, WebRebuilder respects that directive and records the decision in its capture report.</p>
+        <h2>Content-Signal &amp; Content-Usage Directives</h2>
+        <p>WebRebuilder parses <code>Content-Signal</code> (<code>ai-train</code>, <code>ai-input</code>, <code>search</code>) and IETF AIPREF <code>Content-Usage</code> (<code>train-ai</code>, <code>ai-use</code>) directives in <code>robots.txt</code>. <code>ai-train=no</code> / <code>train-ai=n</code> restricts model training while permitting standard archiving; <code>ai-input=no</code> / <code>ai-use=n</code> disables AI analysis and reconstruction. All decisions and unrecognized directives are recorded in the capture report.</p>
         <h2>Abuse &amp; Takedown Contact</h2>
         <p>To report unauthorized crawling or abuse, contact <code>abuse@rebuildweb.org</code> or review our <a href="/acceptable-use/">Acceptable Use Policy</a>.</p>
       </div>
