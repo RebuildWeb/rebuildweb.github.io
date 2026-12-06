@@ -562,6 +562,8 @@ npm test</code></pre>
         <p>When you run WebRebuilder locally or on your own infrastructure, captured files, manifests, and reports are stored in your configured workspace directory (<code>WEBREBUILDER_WORKSPACES_DIR</code>). Sensitive headers, cookies, and bearer tokens are redacted before writing <code>api-map.json</code> or <code>audit-log.jsonl</code>.</p>
         <h2>Retention &amp; Deletion</h2>
         <p>RebuildWeb does not currently operate a hosted multi-tenant SaaS. On self-hosted instances, you retain full control over workspace files and can permanently delete any capture workspace immediately via <code>DELETE /v1/captures/:id</code> or by removing the directory from disk.</p>
+        <h2>AI Data Flow Disclosure</h2>
+        <p>External LLM integration is currently <strong>Planned</strong> (not active in default builds). When an optional LLM provider is configured in future releases, only explicit per-capture user consent (<code>aiConsent: true</code>) and verified domain ownership will permit sending extracted DOM, visible text, or screenshots to an external provider. Content from unverified domains or sites with restrictive <code>Content-Signal</code> directives is never sent to an LLM.</p>
       </div>
     </section>
     `
@@ -671,6 +673,30 @@ npm test</code></pre>
           <li>Published <code>RebuildWeb/rebuildweb.github.io</code> organization website with GitHub Pages workflow deployment.</li>
           <li>Added SSRF DNS pinning, RFC 9309 robots.txt handling, site ownership verification, and 6-stack reconstruction tests.</li>
         </ul>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/crawler/',
+    breadcrumb: 'WebRebuilderBot',
+    title: 'WebRebuilderBot — Crawler Information & Opt-Out',
+    heading: 'WebRebuilderBot',
+    lead: 'Information for site operators about the fixed WebRebuilderBot User-Agent, RFC 9309 robots.txt compliance, and Content-Signal handling.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <h2>User-Agent Identification</h2>
+        <p>WebRebuilder identifies static HTTP requests with a fixed, non-configurable User-Agent:</p>
+        <pre><code>WebRebuilderBot/0.1 (+https://rebuildweb.github.io/crawler/)</code></pre>
+        <h2>How to Block WebRebuilderBot</h2>
+        <p>Add the following directive to your site's <code>robots.txt</code> file to disallow all crawling:</p>
+        <pre><code>User-agent: WebRebuilderBot
+Disallow: /</code></pre>
+        <h2>Content-Signal Directives</h2>
+        <p>WebRebuilder parses <code>Content-Signal</code> directives in <code>robots.txt</code> (for example, <code>Content-Signal: ai-train=no, ai-input=no</code>). When a site signals that content must not be used for AI analysis or reconstruction, WebRebuilder respects that directive and records the decision in its capture report.</p>
+        <h2>Abuse &amp; Takedown Contact</h2>
+        <p>To report unauthorized crawling or abuse, contact <code>abuse@rebuildweb.org</code> or review our <a href="/acceptable-use/">Acceptable Use Policy</a>.</p>
       </div>
     </section>
     `
