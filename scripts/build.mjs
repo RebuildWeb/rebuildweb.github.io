@@ -161,7 +161,21 @@ function renderPage(page) {
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="/">
-        <img class="brand-mark" src="/favicon.svg" alt="RebuildWeb logo" width="32" height="32">
+        <svg class="brand-mark" viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="rw-grad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#22D3EE"/>
+              <stop offset="100%" stop-color="#3B82F6"/>
+            </linearGradient>
+          </defs>
+          <g class="logo-orbit">
+            <circle cx="20" cy="20" r="17.5" stroke="rgba(59,130,246,0.35)" stroke-width="1" stroke-dasharray="4 3"/>
+            <circle class="logo-dot" cx="20" cy="2.5" r="2" fill="#22D3EE"/>
+          </g>
+          <polygon class="logo-hex" points="20,7 31,13.5 31,26.5 20,33 9,26.5 9,13.5" fill="#0B0E16" stroke="url(#rw-grad)" stroke-width="2" stroke-linejoin="round"/>
+          <path class="logo-facets" d="M20 7V20M20 20L31 13.5M20 20L9 13.5" stroke="#3B82F6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle class="logo-core" cx="20" cy="20" r="2.6" fill="#22D3EE"/>
+        </svg>
         <span>RebuildWeb</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>

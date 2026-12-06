@@ -150,9 +150,45 @@ pre code {
 }
 
 .brand-mark {
-  width: 28px;
-  height: 28px;
+  width: 32px;
+  height: 32px;
   flex-shrink: 0;
+  overflow: visible;
+}
+
+.logo-orbit {
+  transform-origin: 20px 20px;
+  animation: logo-orbit-spin 10s linear infinite;
+}
+
+.logo-core {
+  transform-origin: 20px 20px;
+  animation: logo-core-pulse 2.6s ease-in-out infinite;
+}
+
+.brand:hover .logo-orbit {
+  animation-duration: 3s;
+}
+
+.brand:hover .logo-hex {
+  filter: drop-shadow(0 0 6px rgba(34, 211, 238, 0.55));
+}
+
+@keyframes logo-orbit-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes logo-core-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.28); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-orbit,
+  .logo-core {
+    animation: none;
+  }
 }
 
 .nav-toggle {
