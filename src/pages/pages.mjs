@@ -17,32 +17,63 @@ export const pages = [
       "Explore RebuildWeb's open-source tools for website capture, evidence-based technology detection, multilingual analysis, API synthesis, and native project reconstruction.",
     body: `
     <section class="hero">
-      <div class="container">
-        <span class="eyebrow">Open-Source Website Intelligence</span>
-        <h1>Understand the Web. Rebuild with Confidence.</h1>
-        <p class="hero-lead">
-          RebuildWeb builds developer infrastructure for website capture, evidence-based technology detection,
-          multilingual analysis, API synthesis, and native-stack project reconstruction.
-        </p>
-        <div class="button-row">
-          <a class="btn btn-primary" href="/products/webrebuilder/">Explore WebRebuilder</a>
-          <a class="btn btn-secondary" href="/docs/">Read Documentation</a>
-          <a class="btn btn-secondary" href="${SITE.mainRepo}" rel="noopener noreferrer">View on GitHub</a>
+      <svg class="hero-hex-bg" viewBox="0 0 400 340" fill="none" aria-hidden="true">
+        <defs>
+          <pattern id="hex-grid" width="56" height="48" patternUnits="userSpaceOnUse">
+            <polygon points="28,2 54,16 54,44 28,58 2,44 2,16" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+          </pattern>
+          <radialGradient id="hex-fade" cx="25%" cy="25%" r="65%">
+            <stop offset="0%" stop-color="white" stop-opacity="1"/>
+            <stop offset="100%" stop-color="white" stop-opacity="0"/>
+          </radialGradient>
+          <mask id="hex-mask">
+            <rect width="400" height="340" fill="url(#hex-fade)"/>
+          </mask>
+        </defs>
+        <rect width="400" height="340" fill="url(#hex-grid)" mask="url(#hex-mask)"/>
+      </svg>
+      <div class="container hero-grid">
+        <div>
+          <h1>Understand the Web.<br>Rebuild with Confidence.</h1>
+          <p class="hero-lead">
+            Open-source developer infrastructure for website capture, evidence-based technology detection,
+            multilingual analysis, and native-stack project reconstruction.
+          </p>
+          <div class="factual-row">Open source &middot; MIT licensed &middot; TypeScript</div>
+          <div class="button-row">
+            <a class="btn-glow-pill" href="/products/webrebuilder/">Explore WebRebuilder</a>
+            <a class="btn-text-arrow" href="/docs/">Read the docs <span aria-hidden="true">&gt;</span></a>
+          </div>
         </div>
-        <div class="pipeline-strip" aria-label="WebRebuilder processing pipeline">
-          <span class="pipeline-step">CAPTURE</span>
-          <span class="pipeline-arrow" aria-hidden="true">-&gt;</span>
-          <span class="pipeline-step">DETECT</span>
-          <span class="pipeline-arrow" aria-hidden="true">-&gt;</span>
-          <span class="pipeline-step">UNDERSTAND</span>
-          <span class="pipeline-arrow" aria-hidden="true">-&gt;</span>
-          <span class="pipeline-step">ORGANIZE</span>
-          <span class="pipeline-arrow" aria-hidden="true">-&gt;</span>
-          <span class="pipeline-step">GENERATE</span>
-          <span class="pipeline-arrow" aria-hidden="true">-&gt;</span>
-          <span class="pipeline-step">VALIDATE</span>
-          <span class="pipeline-arrow" aria-hidden="true">-&gt;</span>
-          <span class="pipeline-step">EXPORT</span>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbit-stage">
+            <div class="orbit-ring"><span class="orbit-dot"></span></div>
+            <span class="orbit-label orbit-label-1">CAPTURE</span>
+            <span class="orbit-label orbit-label-2">DETECT</span>
+            <span class="orbit-label orbit-label-3">REBUILD</span>
+            <svg width="210" height="210" viewBox="0 0 210 210" fill="none">
+              <defs>
+                <linearGradient id="facet-a" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.85"/>
+                  <stop offset="100%" stop-color="#0B0E16" stop-opacity="0.95"/>
+                </linearGradient>
+                <linearGradient id="facet-b" x1="1" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.75"/>
+                  <stop offset="100%" stop-color="#111827" stop-opacity="0.95"/>
+                </linearGradient>
+              </defs>
+              <polygon points="105,16 184,60 105,105" fill="url(#facet-a)" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+              <polygon points="105,16 26,60 105,105" fill="#0F172A" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+              <polygon points="184,60 184,150 105,105" fill="#0B1120" stroke="rgba(59,130,246,0.4)" stroke-width="1"/>
+              <polygon points="26,60 26,150 105,105" fill="url(#facet-b)" stroke="rgba(34,211,238,0.45)" stroke-width="1"/>
+              <polygon points="105,194 184,150 105,105" fill="url(#facet-b)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+              <polygon points="105,194 26,150 105,105" fill="#080B12" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+              <circle cx="105" cy="105" r="5" fill="#22D3EE"/>
+              <circle cx="105" cy="16" r="3" fill="#F4F4F6"/>
+              <circle cx="184" cy="60" r="3" fill="#3B82F6"/>
+              <circle cx="26" cy="150" r="3" fill="#22D3EE"/>
+            </svg>
+          </div>
         </div>
       </div>
     </section>
@@ -50,8 +81,8 @@ export const pages = [
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <h2>Our Technology Ecosystem</h2>
-          <p>WebRebuilder separates original captured resources from reconstructed source code and reports every detection with verifiable evidence.</p>
+          <h2>What WebRebuilder does</h2>
+          <p>WebRebuilder separates original captured resources from reconstructed source code and reports every detection with observable evidence.</p>
         </div>
         <div class="grid-3">
           <article class="card">
@@ -567,6 +598,76 @@ npm test</code></pre>
           <li>Bypassing authentication, paywalls, CAPTCHAs, or access controls.</li>
           <li>Denial-of-service crawling or ignoring rate limits and server capacity.</li>
           <li>Redistributing copyrighted third-party content or proprietary assets without permission.</li>
+        </ul>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/status/',
+    breadcrumb: 'Feature Status',
+    title: 'Platform Feature Status',
+    heading: 'Feature Status',
+    lead: 'Current implementation status across all WebRebuilder modules, verified against automated CI tests.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Module</th><th>Status</th><th>Verification</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Static Crawler &amp; Asset Capture</td><td><span class="badge badge-available">Available</span></td><td>Tested in CI against local HTTP fixtures</td></tr>
+              <tr><td>SSRF, Zip Slip &amp; Allowlist Guards</td><td><span class="badge badge-available">Available</span></td><td>Unit tested in CI (IPv4/IPv6/DNS pinning/path containment)</td></tr>
+              <tr><td>REST API &amp; Streaming ZIP Export</td><td><span class="badge badge-available">Available</span></td><td>Tested end-to-end in CI</td></tr>
+              <tr><td>Technology Detection Engine</td><td><span class="badge badge-experimental">Experimental</span></td><td>Rule-based local engine; benchmarked on ground-truth fixtures</td></tr>
+              <tr><td>Language Detection Engine</td><td><span class="badge badge-experimental">Experimental</span></td><td>Tested across 10 languages + RTL; Lingua adapter planned</td></tr>
+              <tr><td>API Map &amp; OpenAPI Synthesis</td><td><span class="badge badge-experimental">Experimental</span></td><td>Form/fetch extraction + Hono mock generation</td></tr>
+              <tr><td>Native-Stack Reconstruction</td><td><span class="badge badge-experimental">Experimental</span></td><td>6 adapters tested for file generation; full build verification in progress</td></tr>
+              <tr><td>Playwright Browser &amp; Visual Diff</td><td><span class="badge badge-planned">Planned</span></td><td>Adapter scaffolded; pixel-diff comparison not yet implemented</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/roadmap/',
+    breadcrumb: 'Roadmap',
+    title: 'RebuildWeb Roadmap',
+    heading: 'Project Roadmap',
+    lead: 'Phased engineering milestones for WebRebuilder and the RebuildWeb ecosystem.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <h2>Phase 1 &ndash; Core Capture &amp; Security</h2>
+        <p>Static crawling, RFC 9309 robots.txt compliance, DNS-pinned SSRF protection, archive limits, and ZIP export.</p>
+        <h2>Phase 2 &ndash; Ownership Verification &amp; Auditability</h2>
+        <p>DNS TXT / <code>/.well-known/</code> / meta tag verification tokens, sensitive-page blocklists, and append-only audit logs.</p>
+        <h2>Phase 3 &ndash; Detection Accuracy &amp; Build Verification</h2>
+        <p>Lingua (Apache-2.0) language adapter, precision/recall evaluation reports, and CI build verification for reconstructed projects.</p>
+        <h2>Phase 4 &ndash; Persistence &amp; Browser Engine</h2>
+        <p>SQLite/PostgreSQL repository layer, Playwright Chromium CI job, and visual regression comparison.</p>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/changelog/',
+    breadcrumb: 'Changelog',
+    title: 'Changelog',
+    heading: 'Changelog',
+    lead: 'Release history and verified changes across RebuildWeb.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <h2>0.1.0 &ndash; Initial Public Release</h2>
+        <ul>
+          <li>Published <code>RebuildWeb/webrebuilder</code> core TypeScript platform under the MIT License.</li>
+          <li>Published <code>RebuildWeb/rebuildweb.github.io</code> organization website with GitHub Pages workflow deployment.</li>
+          <li>Added SSRF DNS pinning, RFC 9309 robots.txt handling, site ownership verification, and 6-stack reconstruction tests.</li>
         </ul>
       </div>
     </section>

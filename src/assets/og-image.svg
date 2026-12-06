@@ -1,22 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
-  <rect width="1200" height="630" fill="#0B1120"/>
+  <rect width="1200" height="630" fill="#050507"/>
   <defs>
-    <radialGradient id="glow" cx="50%" cy="40%" r="60%">
-      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    <radialGradient id="glow" cx="75%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#glow)"/>
-  <g transform="translate(96, 120)">
-    <rect width="72" height="72" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
-    <path d="M22 24L36 16L50 24V40L36 48L22 40V24Z" stroke="#38BDF8" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M36 16V32M36 32L50 24M36 32L22 24" stroke="#818CF8" stroke-width="2.5" stroke-linejoin="round"/>
-    <path d="M26 48L36 54L46 48" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="96" y="48" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="700">RebuildWeb</text>
+  <g transform="translate(96, 110)">
+    <rect width="64" height="64" rx="14" fill="#0B0E16" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+    <path d="M18 22L32 14L46 22V38L32 46L18 38V22Z" stroke="#22D3EE" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M32 14V30M32 30L46 22M32 30L18 22" stroke="#3B82F6" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="86" y="42" fill="#F4F4F6" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="700" letter-spacing="4">REBUILDWEB</text>
   </g>
-  <text x="96" y="290" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="800">Understand the Web.</text>
-  <text x="96" y="360" fill="#38BDF8" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="800">Rebuild with Confidence.</text>
-  <text x="96" y="435" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="26">Open-source website capture, evidence-based technology detection,</text>
-  <text x="96" y="472" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="26">multilingual analysis, API synthesis, and native project reconstruction.</text>
-  <text x="96" y="555" fill="#64748B" font-family="ui-monospace, monospace" font-size="22">https://rebuildweb.github.io  ·  github.com/RebuildWeb</text>
+  <text x="96" y="280" fill="#F4F4F6" font-family="system-ui, -apple-system, sans-serif" font-size="58" font-weight="700">Understand the Web.</text>
+  <text x="96" y="352" fill="#22D3EE" font-family="system-ui, -apple-system, sans-serif" font-size="58" font-weight="700">Rebuild with Confidence.</text>
+  <text x="96" y="430" fill="#A9A9B3" font-family="system-ui, -apple-system, sans-serif" font-size="24">Open-source website capture, evidence-based technology detection,</text>
+  <text x="96" y="466" fill="#A9A9B3" font-family="system-ui, -apple-system, sans-serif" font-size="24">multilingual analysis, and native-stack project reconstruction.</text>
+  <text x="96" y="555" fill="#8B8B98" font-family="ui-monospace, monospace" font-size="20">https://rebuildweb.github.io  ·  MIT Licensed  ·  TypeScript</text>
 </svg>
