@@ -148,11 +148,13 @@ function renderPage(page) {
   <meta property="og:title" content="${escapeHtml(fullTitle)}">
   <meta property="og:description" content="${escapeHtml(metaDesc)}">
   <meta property="og:url" content="${escapeHtml(canonicalUrl)}">
-  <meta property="og:image" content="${SITE.url}/assets/og-image.svg">
+  <meta property="og:image" content="${SITE.url}/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(fullTitle)}">
   <meta name="twitter:description" content="${escapeHtml(metaDesc)}">
-  <meta name="twitter:image" content="${SITE.url}/assets/og-image.svg">
+  <meta name="twitter:image" content="${SITE.url}/assets/og-image.png">
   <link rel="stylesheet" href="/styles/main.css">
   ${renderJsonLd(page)}
 </head>
@@ -211,7 +213,7 @@ function renderPage(page) {
       </div>
       <div class="footer-bottom">
         <span>&copy; 2026 RebuildWeb. Released under the MIT License.</span>
-        <span>Hosted on GitHub Pages &middot; <a href="/sitemap.xml">Sitemap</a> &middot; <a href="/robots.txt">robots.txt</a></span>
+        <span><a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/acceptable-use/">Acceptable Use</a> &middot; <a href="/sitemap.xml">Sitemap</a> &middot; <a href="/robots.txt">robots.txt</a></span>
       </div>
     </div>
   </footer>
@@ -250,6 +252,10 @@ function build() {
   fs.copyFileSync(
     path.join(rootDir, 'src', 'assets', 'og-image.svg'),
     path.join(distDir, 'assets', 'og-image.svg')
+  );
+  fs.copyFileSync(
+    path.join(rootDir, 'src', 'assets', 'og-image.png'),
+    path.join(distDir, 'assets', 'og-image.png')
   );
 
   const sitemapEntries = [];

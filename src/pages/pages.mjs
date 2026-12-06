@@ -57,37 +57,37 @@ export const pages = [
           <article class="card">
             <span class="badge badge-available">Available</span>
             <h3>Website Capture</h3>
-            <p>Hybrid static and browser-based crawling with SHA-256 asset deduplication, SSRF protection, and structured manifest generation.</p>
+            <p>Static HTML/CSS/JS crawling with SHA-256 asset deduplication, SSRF protection, and structured manifest generation.</p>
             <a class="card-link" href="/website-capture/">Learn about Capture &rarr;</a>
           </article>
           <article class="card">
-            <span class="badge badge-available">Available</span>
+            <span class="badge badge-experimental">Experimental</span>
             <h3>Technology Detection</h3>
-            <p>Evidence-backed fingerprinting across HTTP headers, DOM markers, script bundles, and CSS patterns with calibrated confidence scores.</p>
+            <p>Local rule-based fingerprinting across HTTP headers, DOM markers, script bundles, and CSS patterns with observable evidence.</p>
             <a class="card-link" href="/technology-detection/">Explore Detectors &rarr;</a>
           </article>
           <article class="card">
-            <span class="badge badge-available">Available</span>
+            <span class="badge badge-experimental">Experimental</span>
             <h3>Language Detection</h3>
-            <p>Page-level and section-level language identification, hreflang discovery, RTL support, and full localization preservation.</p>
+            <p>Page-level language identification, hreflang discovery, RTL metadata preservation, and locale route mapping.</p>
             <a class="card-link" href="/language-detection/">Inspect Language Engine &rarr;</a>
           </article>
           <article class="card">
-            <span class="badge badge-available">Available</span>
+            <span class="badge badge-experimental">Experimental</span>
             <h3>API &amp; Backend Synthesis</h3>
-            <p>Analyze observed network requests, redact secrets, generate OpenAPI 3.x contracts, and scaffold local mock or backend adapters.</p>
+            <p>Analyze observed network and form endpoints, redact secrets, generate OpenAPI 3.0.3 specs, and scaffold local mock routes.</p>
             <a class="card-link" href="/developers/">View API Architecture &rarr;</a>
           </article>
           <article class="card">
-            <span class="badge badge-available">Available</span>
+            <span class="badge badge-experimental">Experimental</span>
             <h3>Native Stack Reconstruction</h3>
-            <p>Generate structured projects that match the detected stack (Vanilla, React + Vite, Next.js, Vue, Nuxt, WordPress) without silent framework switching.</p>
+            <p>Generate starter project scaffolds that match the detected stack (Vanilla, React + Vite, Next.js, Vue, Nuxt, WordPress theme skeleton).</p>
             <a class="card-link" href="/products/webrebuilder/">See Reconstruction &rarr;</a>
           </article>
           <article class="card">
             <span class="badge badge-available">Available</span>
-            <h3>Quality &amp; Security Audits</h3>
-            <p>Automated build validation, broken-link checks, OWASP SSRF guards, Zip Slip prevention, and transparent completeness scoring.</p>
+            <h3>Security &amp; Quality Checks</h3>
+            <p>OWASP SSRF guards, Zip Slip prevention, secret redaction, and transparent missing-resource reporting.</p>
             <a class="card-link" href="/security/">Review Security Model &rarr;</a>
           </article>
         </div>
@@ -164,28 +164,28 @@ export const pages = [
               </tr>
               <tr>
                 <td>Evidence-Based Technology Detection</td>
-                <td><span class="badge badge-available">Available</span></td>
-                <td>Local fingerprint engine covering frontend, meta-frameworks, CSS, build tools, CMS, and hosting signals.</td>
+                <td><span class="badge badge-experimental">Experimental</span></td>
+                <td>Local rule-based fingerprint engine authored for RebuildWeb; covers frontend, meta-frameworks, CSS, build tools, CMS, and hosting signals.</td>
               </tr>
               <tr>
                 <td>Multilingual Language Detection</td>
-                <td><span class="badge badge-available">Available</span></td>
-                <td>Per-page and per-section analysis combining HTML attributes, hreflang, routes, and text heuristics.</td>
+                <td><span class="badge badge-experimental">Experimental</span></td>
+                <td>Per-page analysis combining HTML attributes, hreflang, routes, and script/stopword heuristics.</td>
               </tr>
               <tr>
                 <td>API Map &amp; OpenAPI Synthesis</td>
-                <td><span class="badge badge-available">Available</span></td>
-                <td>Network request extraction, secret redaction, OpenAPI 3.x generation, and local Hono mock routes.</td>
+                <td><span class="badge badge-experimental">Experimental</span></td>
+                <td>Form/script/network endpoint extraction, secret redaction, OpenAPI 3.0.3 generation, and local Hono mock routes.</td>
               </tr>
               <tr>
                 <td>Native-Stack Reconstruction</td>
-                <td><span class="badge badge-available">Available</span></td>
-                <td>Adapters for Vanilla HTML/CSS/JS, React + Vite, Next.js, Vue + Vite, Nuxt, and WordPress theme skeletons.</td>
+                <td><span class="badge badge-experimental">Experimental</span></td>
+                <td>Starter scaffolds for Vanilla HTML/CSS/JS, React + Vite, Next.js, Vue + Vite, Nuxt, and WordPress theme skeletons (no server PHP/DB extraction).</td>
               </tr>
               <tr>
                 <td>Playwright Browser Engine</td>
                 <td><span class="badge badge-experimental">Experimental</span></td>
-                <td>Dynamic DOM, SPA route capture, and multi-viewport screenshots when Chromium is available.</td>
+                <td>Dynamic DOM, SPA route capture, and multi-viewport screenshots when Chromium is installed; visual pixel-diff comparison is planned.</td>
               </tr>
               <tr>
                 <td>Cloud SaaS Multi-Tenant Billing</td>
@@ -511,6 +511,62 @@ npm test</code></pre>
           <li><strong>Evidence over guesswork:</strong> Report confidence and observable proof rather than unverified claims.</li>
           <li><strong>Respect the original stack:</strong> Reconstruct in the detected framework instead of forcing a single opinionated template.</li>
           <li><strong>Open-source first:</strong> Permissive licensing, modular adapters, and zero mandatory proprietary lock-in.</li>
+        </ul>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/privacy/',
+    breadcrumb: 'Privacy Policy',
+    title: 'Privacy Policy',
+    heading: 'Privacy Policy',
+    lead: 'How RebuildWeb handles data on its static organization website and within self-hosted WebRebuilder deployments.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <h2>Static Organization Website</h2>
+        <p><code>https://rebuildweb.github.io/</code> is a static website hosted on GitHub Pages. RebuildWeb does not set advertising cookies, run third-party behavioral trackers, or collect personal accounts on this website.</p>
+        <h2>Self-Hosted WebRebuilder Instances</h2>
+        <p>When you run WebRebuilder locally or on your own infrastructure, captured files, manifests, and reports are stored in your configured workspace directory. Sensitive headers, cookies, and bearer tokens are redacted before writing <code>api-map.json</code>.</p>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/terms/',
+    breadcrumb: 'Terms of Use',
+    title: 'Terms of Use',
+    heading: 'Terms of Use',
+    lead: 'Terms governing the use of RebuildWeb documentation, website, and open-source software.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <h2>Open-Source Software</h2>
+        <p>WebRebuilder and the RebuildWeb website are provided under the MIT License, "AS IS", without warranty of any kind. You are solely responsible for ensuring that your use of WebRebuilder complies with applicable laws, copyright rules, and target website terms of service.</p>
+        <h2>No Guaranteed Accuracy</h2>
+        <p>Technology detections, language classifications, and synthesized API contracts are analytical aids based on publicly observable HTTP and client-side signals.</p>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/acceptable-use/',
+    breadcrumb: 'Acceptable Use Policy',
+    title: 'Acceptable Use & Authorization Policy',
+    heading: 'Acceptable Use Policy',
+    lead: 'WebRebuilder is designed strictly for authorized website analysis, archiving, migration, and developer reconstruction.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <h2>Authorized Targets Only</h2>
+        <p>You may only run WebRebuilder against websites and domains that you own, maintain, or have explicit authorization to analyze. WebRebuilder supports domain allowlists (<code>WEBREBUILDER_ALLOWED_DOMAINS</code>) and explicit authorization confirmation.</p>
+        <h2>Prohibited Activities</h2>
+        <ul>
+          <li>Phishing, brand impersonation, or credential harvesting.</li>
+          <li>Bypassing authentication, paywalls, CAPTCHAs, or access controls.</li>
+          <li>Denial-of-service crawling or ignoring rate limits and server capacity.</li>
+          <li>Redistributing copyrighted third-party content or proprietary assets without permission.</li>
         </ul>
       </div>
     </section>

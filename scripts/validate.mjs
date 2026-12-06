@@ -92,7 +92,7 @@ function validate() {
     }
   }
 
-  for (const requiredFile of ['sitemap.xml', 'robots.txt', '404.html', 'favicon.svg', 'styles/main.css']) {
+  for (const requiredFile of ['sitemap.xml', 'robots.txt', '404.html', 'favicon.svg', 'assets/og-image.png', 'styles/main.css']) {
     if (!fs.existsSync(path.join(distDir, requiredFile))) {
       errors.push(`Missing required file: ${requiredFile}`);
     }
