@@ -1,0 +1,534 @@
+export const SITE = {
+  name: 'RebuildWeb',
+  url: 'https://rebuildweb.github.io',
+  githubOrg: 'https://github.com/RebuildWeb',
+  mainRepo: 'https://github.com/RebuildWeb/webrebuilder',
+  websiteRepo: 'https://github.com/RebuildWeb/rebuildweb.github.io',
+  orgDescription:
+    'RebuildWeb develops open-source tools and developer infrastructure for website intelligence, technology detection, website capture and native project reconstruction.'
+};
+
+export const pages = [
+  {
+    route: '/',
+    isHome: true,
+    title: 'RebuildWeb — Understand the Web. Rebuild with Confidence.',
+    description:
+      "Explore RebuildWeb's open-source tools for website capture, evidence-based technology detection, multilingual analysis, API synthesis, and native project reconstruction.",
+    body: `
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Open-Source Website Intelligence</span>
+        <h1>Understand the Web. Rebuild with Confidence.</h1>
+        <p class="hero-lead">
+          RebuildWeb builds developer infrastructure for website capture, evidence-based technology detection,
+          multilingual analysis, API synthesis, and native-stack project reconstruction.
+        </p>
+        <div class="button-row">
+          <a class="btn btn-primary" href="/products/webrebuilder/">Explore WebRebuilder</a>
+          <a class="btn btn-secondary" href="/docs/">Read Documentation</a>
+          <a class="btn btn-secondary" href="${SITE.mainRepo}" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+        <div class="pipeline-strip" aria-label="WebRebuilder processing pipeline">
+          <span class="pipeline-step">CAPTURE</span>
+          <span class="pipeline-arrow" aria-hidden="true">-&gt;</span>
+          <span class="pipeline-step">DETECT</span>
+          <span class="pipeline-arrow" aria-hidden="true">-&gt;</span>
+          <span class="pipeline-step">UNDERSTAND</span>
+          <span class="pipeline-arrow" aria-hidden="true">-&gt;</span>
+          <span class="pipeline-step">ORGANIZE</span>
+          <span class="pipeline-arrow" aria-hidden="true">-&gt;</span>
+          <span class="pipeline-step">GENERATE</span>
+          <span class="pipeline-arrow" aria-hidden="true">-&gt;</span>
+          <span class="pipeline-step">VALIDATE</span>
+          <span class="pipeline-arrow" aria-hidden="true">-&gt;</span>
+          <span class="pipeline-step">EXPORT</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Technology Ecosystem</h2>
+          <p>WebRebuilder separates original captured resources from reconstructed source code and reports every detection with verifiable evidence.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="badge badge-available">Available</span>
+            <h3>Website Capture</h3>
+            <p>Hybrid static and browser-based crawling with SHA-256 asset deduplication, SSRF protection, and structured manifest generation.</p>
+            <a class="card-link" href="/website-capture/">Learn about Capture &rarr;</a>
+          </article>
+          <article class="card">
+            <span class="badge badge-available">Available</span>
+            <h3>Technology Detection</h3>
+            <p>Evidence-backed fingerprinting across HTTP headers, DOM markers, script bundles, and CSS patterns with calibrated confidence scores.</p>
+            <a class="card-link" href="/technology-detection/">Explore Detectors &rarr;</a>
+          </article>
+          <article class="card">
+            <span class="badge badge-available">Available</span>
+            <h3>Language Detection</h3>
+            <p>Page-level and section-level language identification, hreflang discovery, RTL support, and full localization preservation.</p>
+            <a class="card-link" href="/language-detection/">Inspect Language Engine &rarr;</a>
+          </article>
+          <article class="card">
+            <span class="badge badge-available">Available</span>
+            <h3>API &amp; Backend Synthesis</h3>
+            <p>Analyze observed network requests, redact secrets, generate OpenAPI 3.x contracts, and scaffold local mock or backend adapters.</p>
+            <a class="card-link" href="/developers/">View API Architecture &rarr;</a>
+          </article>
+          <article class="card">
+            <span class="badge badge-available">Available</span>
+            <h3>Native Stack Reconstruction</h3>
+            <p>Generate structured projects that match the detected stack (Vanilla, React + Vite, Next.js, Vue, Nuxt, WordPress) without silent framework switching.</p>
+            <a class="card-link" href="/products/webrebuilder/">See Reconstruction &rarr;</a>
+          </article>
+          <article class="card">
+            <span class="badge badge-available">Available</span>
+            <h3>Quality &amp; Security Audits</h3>
+            <p>Automated build validation, broken-link checks, OWASP SSRF guards, Zip Slip prevention, and transparent completeness scoring.</p>
+            <a class="card-link" href="/security/">Review Security Model &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Built for Engineering Transparency</h2>
+          <p>A website URL only exposes public client-side and HTTP responses. WebRebuilder never claims to download hidden server-side source code or private databases.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Strict Source Separation</h3>
+            <p>Every capture workspace separates <code>original/</code> (immutable captured files), <code>offline/</code> (rewritten static archive), and <code>reconstructed/</code> (generated native-stack project).</p>
+          </div>
+          <div class="card">
+            <h3>Honest Uncertainty Reporting</h3>
+            <p>When server-side languages, databases, or private APIs lack observable evidence, WebRebuilder reports them as <code>UNKNOWN</code> or <code>UNAVAILABLE</code> rather than guessing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Open Source &amp; Community</h2>
+          <p>RebuildWeb projects are released under permissive open-source licenses with clear third-party notices and no mandatory paid API lock-in.</p>
+        </div>
+        <div class="button-row">
+          <a class="btn btn-primary" href="/contributing/">Contribute to RebuildWeb</a>
+          <a class="btn btn-secondary" href="${SITE.githubOrg}" rel="noopener noreferrer">Browse Repositories</a>
+        </div>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/products/webrebuilder/',
+    breadcrumb: 'WebRebuilder',
+    title: 'WebRebuilder — Website Capture & Native Project Reconstruction',
+    heading: 'WebRebuilder',
+    lead: 'An API-first platform that captures accessible website resources, detects technologies and languages with verifiable evidence, synthesizes missing API contracts, and reconstructs projects in their native stack.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <h2>What WebRebuilder Does</h2>
+        <p>Given an authorized HTTP or HTTPS URL, WebRebuilder runs a deterministic multi-stage pipeline before any reconstruction step begins:</p>
+        <ol>
+          <li><strong>Capture:</strong> Discovers pages via sitemaps, robots rules, and internal links while downloading HTML, CSS, JavaScript, fonts, images, and metadata with SHA-256 deduplication.</li>
+          <li><strong>Detect:</strong> Evaluates HTTP headers, DOM structure, bundle signatures, and runtime signals to identify frameworks, languages, CSS systems, and build tools.</li>
+          <li><strong>Analyze APIs:</strong> Extracts observed REST/GraphQL endpoints, redacts tokens and cookies, and generates OpenAPI 3.x specifications and local mock handlers for missing endpoints.</li>
+          <li><strong>Reconstruct:</strong> Selects a matching <code>ProjectGeneratorAdapter</code> for the detected stack and builds an editable project in <code>reconstructed/</code> without modifying <code>original/</code>.</li>
+          <li><strong>Validate &amp; Export:</strong> Runs structural, link, and quality checks, then packages the workspace as a streaming ZIP archive.</li>
+        </ol>
+
+        <h2>Feature Availability</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Capability</th>
+                <th>Status</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Static Crawler &amp; Asset Capture</td>
+                <td><span class="badge badge-available">Available</span></td>
+                <td>Cheerio-based HTML/CSS/JS/asset capture, sitemap discovery, SHA-256 manifest, ZIP export.</td>
+              </tr>
+              <tr>
+                <td>Evidence-Based Technology Detection</td>
+                <td><span class="badge badge-available">Available</span></td>
+                <td>Local fingerprint engine covering frontend, meta-frameworks, CSS, build tools, CMS, and hosting signals.</td>
+              </tr>
+              <tr>
+                <td>Multilingual Language Detection</td>
+                <td><span class="badge badge-available">Available</span></td>
+                <td>Per-page and per-section analysis combining HTML attributes, hreflang, routes, and text heuristics.</td>
+              </tr>
+              <tr>
+                <td>API Map &amp; OpenAPI Synthesis</td>
+                <td><span class="badge badge-available">Available</span></td>
+                <td>Network request extraction, secret redaction, OpenAPI 3.x generation, and local Hono mock routes.</td>
+              </tr>
+              <tr>
+                <td>Native-Stack Reconstruction</td>
+                <td><span class="badge badge-available">Available</span></td>
+                <td>Adapters for Vanilla HTML/CSS/JS, React + Vite, Next.js, Vue + Vite, Nuxt, and WordPress theme skeletons.</td>
+              </tr>
+              <tr>
+                <td>Playwright Browser Engine</td>
+                <td><span class="badge badge-experimental">Experimental</span></td>
+                <td>Dynamic DOM, SPA route capture, and multi-viewport screenshots when Chromium is available.</td>
+              </tr>
+              <tr>
+                <td>Cloud SaaS Multi-Tenant Billing</td>
+                <td><span class="badge badge-planned">Planned</span></td>
+                <td>Organization workspaces, usage quotas, and distributed queue workers.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>What Cannot Be Reconstructed</h2>
+        <div class="callout">
+          <strong>Important boundary:</strong> A public URL never grants access to private server-side source code, private databases, payment processors, or production authentication secrets. WebRebuilder marks unobservable backend layers as <code>UNKNOWN</code> and generates clearly labeled local alternatives rather than pretending to recover private server code.
+        </div>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/technology-detection/',
+    breadcrumb: 'Technology Detection',
+    title: 'Technology Detection Engine',
+    heading: 'Evidence-Based Technology Detection',
+    lead: 'WebRebuilder uses a local, extensible fingerprint engine that combines multiple independent signals and attaches verifiable evidence to every finding.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <h2>Why Single-Signal Detection Fails</h2>
+        <p>Checking only for a library name inside HTML markup produces false positives and misses bundled frameworks. WebRebuilder evaluates HTTP response headers, HTML meta tags, DOM attributes, script filenames, bundle signatures, CSS class patterns, and cookie prefixes together.</p>
+
+        <h2>Confidence Classification</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Score Range</th>
+                <th>Status</th>
+                <th>Interpretation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>90 &ndash; 100</td>
+                <td><code>confirmed</code></td>
+                <td>Multiple strong, independent signals observed (for example, <code>__NEXT_DATA__</code> plus <code>/_next/static/</code> chunks).</td>
+              </tr>
+              <tr>
+                <td>75 &ndash; 89</td>
+                <td><code>probable</code></td>
+                <td>Strong framework or library evidence present, though version or secondary markers may be partial.</td>
+              </tr>
+              <tr>
+                <td>50 &ndash; 74</td>
+                <td><code>possible</code></td>
+                <td>Weak or ambiguous indicators; requires manual verification before strict stack locking.</td>
+              </tr>
+              <tr>
+                <td>0 &ndash; 49</td>
+                <td><code>unknown</code></td>
+                <td>Insufficient evidence. Backend languages and databases remain <code>UNKNOWN</code> unless directly evidenced.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Supported Technology Categories</h2>
+        <ul>
+          <li><strong>Frontend Frameworks:</strong> React, Vue, Angular, Svelte, SolidJS, Preact, Alpine.js, Lit, Qwik, Vanilla JS.</li>
+          <li><strong>Meta-Frameworks:</strong> Next.js, Nuxt, SvelteKit, Remix, Astro, Gatsby.</li>
+          <li><strong>Languages:</strong> JavaScript, TypeScript, JSX, TSX, HTML, CSS, SCSS, Less; server languages (PHP, Python, Ruby, Java, C#, Go, Rust) only when headers or routes provide evidence.</li>
+          <li><strong>CSS &amp; UI Systems:</strong> Tailwind CSS, Bootstrap, Bulma, Material UI, Ant Design, Chakra UI, Shadcn/UI patterns, CSS Modules, Styled Components.</li>
+          <li><strong>Build Tools &amp; Infrastructure:</strong> Vite, Webpack, Rollup, Parcel, Turbopack, esbuild, Cloudflare, Vercel, Netlify, AWS.</li>
+          <li><strong>CMS &amp; Commerce:</strong> WordPress, Shopify, WooCommerce, Drupal, Joomla, Strapi, Sanity, Contentful.</li>
+        </ul>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/language-detection/',
+    breadcrumb: 'Language Detection',
+    title: 'Multilingual Website & Language Detection',
+    heading: 'Language & Localization Detection',
+    lead: 'Analyze multilingual websites page by page and section by section while preserving hreflang alternates, RTL layouts, and translation resources.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <h2>Beyond <code>&lt;html lang&gt;</code></h2>
+        <p>Many websites declare a single default <code>lang</code> attribute on the root element while serving localized subpaths (<code>/tr/</code>, <code>/de/</code>, <code>/fr/</code>) or mixed-language sections. WebRebuilder combines multiple signals per page:</p>
+        <ul>
+          <li>HTML <code>lang</code> and <code>xml:lang</code> attributes</li>
+          <li><code>&lt;link rel="alternate" hreflang="..."&gt;</code> mappings and sitemap alternates</li>
+          <li>URL path prefixes and subdomain locale patterns</li>
+          <li>JSON-LD <code>inLanguage</code> metadata and language switcher links</li>
+          <li>Script and trigram/stopword text analysis on extracted visible copy</li>
+        </ul>
+
+        <h2>Localization Preservation Rules</h2>
+        <p>When reconstructing a multilingual site, WebRebuilder preserves every detected locale route, RTL text direction (such as Arabic and Hebrew), translation JSON payloads, and SEO <code>hreflang</code> links. It never collapses a 12-language site into a single language.</p>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/website-capture/',
+    breadcrumb: 'Website Capture',
+    title: 'Website Capture & Asset Pipeline',
+    heading: 'Website Capture Engine',
+    lead: 'Two-stage static and browser-driven crawling with canonical URL normalization, SHA-256 content hashing, and immutable source archiving.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <h2>Hybrid Crawling Architecture</h2>
+        <p>Static HTML pages are fetched directly using Cheerio-based parsing for speed and low memory overhead. When JavaScript rendering is enabled and Playwright Chromium is available, dynamic SPAs, lazy-loaded media, and client-side API calls are captured in an isolated browser context.</p>
+
+        <h2>Workspace Directory Layout</h2>
+        <pre><code>website-project/
+├── original/         # Immutable captured HTML, CSS, JS, fonts, images, media
+├── offline/          # Path-rewritten archive viewable without network access
+├── reconstructed/    # Native-stack project generated from detected technologies
+├── screenshots/      # Responsive captures (desktop, laptop, tablet, mobile)
+├── reports/          # technology-report.json, language-report.json, quality-report.json
+├── api/              # openapi.yaml, fixtures/, and generated local backend
+└── manifest.json     # Per-resource URL, MIME type, SHA-256, status, and origin</code></pre>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/developers/',
+    breadcrumb: 'Developers',
+    title: 'API & Developer Tools',
+    heading: 'API-First Developer Platform',
+    lead: 'Integrate website capture, technology detection, API synthesis, and project reconstruction into your own workflows via REST endpoints or the CLI.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <h2>Core REST Endpoints</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Method &amp; Path</th>
+                <th>Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><code>POST /v1/captures</code></td><td>Create and start a new capture job with SSRF validation.</td></tr>
+              <tr><td><code>GET /v1/captures/:id</code></td><td>Retrieve capture status, progress metrics, and summary.</td></tr>
+              <tr><td><code>GET /v1/captures/:id/pages</code></td><td>List discovered pages with status codes and detected languages.</td></tr>
+              <tr><td><code>GET /v1/captures/:id/assets</code></td><td>List captured assets with MIME types, sizes, and SHA-256 hashes.</td></tr>
+              <tr><td><code>GET /v1/captures/:id/technologies</code></td><td>Fetch technology detections, confidence scores, and evidence.</td></tr>
+              <tr><td><code>GET /v1/captures/:id/languages</code></td><td>Fetch primary language, locales, RTL flags, and per-page breakdown.</td></tr>
+              <tr><td><code>GET /v1/captures/:id/api-map</code></td><td>Inspect discovered API endpoints and redacted schemas.</td></tr>
+              <tr><td><code>POST /v1/captures/:id/generate-api</code></td><td>Generate OpenAPI 3.x spec and local mock backend routes.</td></tr>
+              <tr><td><code>POST /v1/captures/:id/reconstruct</code></td><td>Run the native-stack ProjectGeneratorAdapter.</td></tr>
+              <tr><td><code>GET /v1/captures/:id/report</code></td><td>Retrieve the weighted quality and missing-resource report.</td></tr>
+              <tr><td><code>GET /v1/captures/:id/export</code></td><td>Download the complete workspace as a ZIP archive.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Example Capture Request</h2>
+        <pre><code>curl -X POST http://localhost:3000/v1/captures \\
+  -H "Content-Type: application/json" \\
+  -H "X-API-Key: your-local-api-key" \\
+  -d '{
+    "url": "https://example.com",
+    "maxPages": 25,
+    "maxDepth": 2,
+    "reconstruct": true
+  }'</code></pre>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/docs/',
+    breadcrumb: 'Documentation',
+    title: 'WebRebuilder Documentation',
+    heading: 'Documentation Portal',
+    lead: 'Installation, configuration, architecture, and troubleshooting guides for WebRebuilder.',
+    body: `
+    <section class="section">
+      <div class="container docs-layout">
+        <aside class="docs-sidebar" aria-label="Documentation sections">
+          <h2>Contents</h2>
+          <ul>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#installation">Installation</a></li>
+            <li><a href="#quick-start">Quick Start</a></li>
+            <li><a href="#configuration">Configuration</a></li>
+            <li><a href="#capture">Website Capture</a></li>
+            <li><a href="#technology">Technology Detection</a></li>
+            <li><a href="#language">Language Detection</a></li>
+            <li><a href="#api-gen">API Generation</a></li>
+            <li><a href="#reconstruction">Project Reconstruction</a></li>
+            <li><a href="#export">Export</a></li>
+            <li><a href="#troubleshooting">Troubleshooting</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </aside>
+        <div class="prose">
+          <h2 id="introduction">Introduction</h2>
+          <p>WebRebuilder is an open-source TypeScript platform for capturing accessible website assets, analyzing frameworks and languages with evidence, synthesizing missing API contracts, and generating native-stack projects.</p>
+
+          <h2 id="installation">Installation</h2>
+          <pre><code>git clone https://github.com/RebuildWeb/webrebuilder.git
+cd webrebuilder
+npm install
+npm run build</code></pre>
+
+          <h2 id="quick-start">Quick Start</h2>
+          <p>Start the REST API server and Dashboard UI, or run a capture directly from the CLI:</p>
+          <pre><code>cp .env.example .env
+npm run dev
+# Or via CLI:
+npm run cli -- capture https://example.com --max-pages 10 --reconstruct</code></pre>
+
+          <h2 id="configuration">Configuration</h2>
+          <p>Configure port, workspace storage path, API key authentication, rate limits, and crawl bounds in <code>.env</code>. See <code>.env.example</code> in the repository for all supported variables.</p>
+
+          <h2 id="capture">Website Capture</h2>
+          <p>The crawler enforces OWASP SSRF protections on every initial URL and redirect target, canonicalizes URLs to avoid query-parameter loops, and writes immutable files into <code>original/</code>.</p>
+
+          <h2 id="technology">Technology Detection</h2>
+          <p>Detectors run deterministically against captured headers, HTML, CSS, and JavaScript bundles, outputting <code>technology-report.json</code> with confidence bands and evidence links.</p>
+
+          <h2 id="language">Language Detection</h2>
+          <p>Per-page and per-section language detection outputs <code>language-report.json</code> with primary language, supported locales, RTL metadata, and detection confidence.</p>
+
+          <h2 id="api-gen">API Generation</h2>
+          <p>Observed endpoints are cataloged in <code>api-map.json</code> with sensitive headers redacted. Missing endpoints are scaffolded with <code>openapi.yaml</code>, JSON fixtures, and a local Hono server.</p>
+
+          <h2 id="reconstruction">Project Reconstruction</h2>
+          <p>Adapters map the confirmed stack to an idiomatic project layout inside <code>reconstructed/</code> without altering <code>original/</code>.</p>
+
+          <h2 id="export">Export</h2>
+          <p>Use <code>GET /v1/captures/:id/export</code> or the dashboard Export tab to download a ZIP archive containing <code>original/</code>, <code>offline/</code>, <code>reconstructed/</code>, <code>reports/</code>, <code>api/</code>, and <code>manifest.json</code>.</p>
+
+          <h2 id="troubleshooting">Troubleshooting</h2>
+          <ul>
+            <li><strong>SSRF Blocked Error:</strong> Private IP ranges, localhost, and non-HTTP(S) schemes are blocked by default for security.</li>
+            <li><strong>Playwright Not Installed:</strong> Static crawling works out of the box; run <code>npx playwright install chromium</code> to enable browser rendering.</li>
+          </ul>
+
+          <h2 id="faq">FAQ</h2>
+          <p><strong>Does WebRebuilder download private backend code?</strong> No. Only publicly served HTTP responses and client-side assets can be captured. Missing backend behavior is explicitly marked and locally simulated.</p>
+        </div>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/security/',
+    breadcrumb: 'Security',
+    title: 'Security Architecture & SSRF Prevention',
+    heading: 'Security Architecture',
+    lead: 'Designed around OWASP SSRF prevention, strict path isolation, secret redaction, and safe handling of untrusted web content.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <h2>SSRF &amp; Network Controls</h2>
+        <ul>
+          <li>Accepts only <code>http://</code> and <code>https://</code> schemes.</li>
+          <li>Blocks loopback (<code>127.0.0.0/8</code>, <code>::1</code>), private RFC 1918 ranges (<code>10.0.0.0/8</code>, <code>172.16.0.0/12</code>, <code>192.168.0.0/16</code>), link-local and cloud metadata addresses (<code>169.254.169.254</code>), and IPv6 unique-local/link-local ranges.</li>
+          <li>Resolves and validates DNS records before connecting and re-validates every HTTP redirect hop.</li>
+          <li>Enforces maximum redirect count, response byte limits, and crawl timeouts.</li>
+        </ul>
+
+        <h2>Archive &amp; Filesystem Safety</h2>
+        <ul>
+          <li><strong>Zip Slip &amp; Path Traversal Prevention:</strong> All resolved output paths are canonicalized and verified to stay inside the capture workspace root.</li>
+          <li><strong>Secret Redaction:</strong> Authorization headers, cookies, bearer tokens, and API key patterns are redacted before writing <code>api-map.json</code> or logs.</li>
+          <li><strong>Untrusted Content Isolation:</strong> Captured JavaScript is never executed in the host Node.js process.</li>
+        </ul>
+
+        <h2>Vulnerability Reporting</h2>
+        <p>Please report security issues responsibly through GitHub Security Advisories on the <a href="${SITE.mainRepo}" rel="noopener noreferrer">WebRebuilder repository</a> rather than opening public issues for unpatched vulnerabilities.</p>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/contributing/',
+    breadcrumb: 'Contributing',
+    title: 'Contributing to RebuildWeb',
+    heading: 'Contributing',
+    lead: 'RebuildWeb welcomes contributions across technology fingerprints, language detectors, stack reconstruction adapters, and documentation.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <h2>Development Setup</h2>
+        <pre><code>git clone https://github.com/RebuildWeb/webrebuilder.git
+cd webrebuilder
+npm install
+npm run typecheck
+npm test</code></pre>
+        <h2>Contribution Guidelines</h2>
+        <ul>
+          <li>Use TypeScript strict mode and keep modules focused and testable.</li>
+          <li>Add ground-truth unit tests for every new technology fingerprint or language detector.</li>
+          <li>Only introduce dependencies with permissive licenses (MIT, Apache-2.0, BSD, ISC).</li>
+          <li>Update <code>THIRD-PARTY-NOTICES.md</code> when adding new runtime packages.</li>
+        </ul>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/about/',
+    breadcrumb: 'About',
+    title: 'About RebuildWeb',
+    heading: 'About RebuildWeb',
+    lead: 'An open-source organization building transparent, developer-first tools for understanding and reconstructing web applications.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <h2>Mission</h2>
+        <p>Modern web applications combine multiple frameworks, localization routes, and client-side APIs. RebuildWeb builds open-source tooling that inspects how public web applications are constructed, documents every finding with verifiable evidence, and generates clean, idiomatic starter projects in the detected technology stack.</p>
+        <h2>Core Principles</h2>
+        <ul>
+          <li><strong>Evidence over guesswork:</strong> Report confidence and observable proof rather than unverified claims.</li>
+          <li><strong>Respect the original stack:</strong> Reconstruct in the detected framework instead of forcing a single opinionated template.</li>
+          <li><strong>Open-source first:</strong> Permissive licensing, modular adapters, and zero mandatory proprietary lock-in.</li>
+        </ul>
+      </div>
+    </section>
+    `
+  },
+  {
+    route: '/404.html',
+    noindex: true,
+    breadcrumb: 'Not Found',
+    title: 'Page Not Found',
+    heading: '404 — Page Not Found',
+    lead: 'The page you requested could not be found on RebuildWeb.',
+    body: `
+    <section class="section">
+      <div class="container prose">
+        <p>Return to the <a href="/">RebuildWeb homepage</a> or browse the <a href="/docs/">documentation portal</a>.</p>
+      </div>
+    </section>
+    `
+  }
+];

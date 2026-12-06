@@ -1,0 +1,14 @@
+{
+  "name": "rebuildweb.github.io",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official organization website for RebuildWeb — Discover. Analyze. Rebuild.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "check": "npm run build && npm run validate",
+    "preview": "npx --yes serve dist -l 4173"
+  },
+  "license": "MIT"
+}
