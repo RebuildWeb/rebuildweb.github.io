@@ -559,7 +559,9 @@ npm test</code></pre>
         <h2>Static Organization Website</h2>
         <p><code>https://rebuildweb.github.io/</code> is a static website hosted on GitHub Pages. RebuildWeb does not set advertising cookies, run third-party behavioral trackers, or collect personal accounts on this website.</p>
         <h2>Self-Hosted WebRebuilder Instances</h2>
-        <p>When you run WebRebuilder locally or on your own infrastructure, captured files, manifests, and reports are stored in your configured workspace directory. Sensitive headers, cookies, and bearer tokens are redacted before writing <code>api-map.json</code>.</p>
+        <p>When you run WebRebuilder locally or on your own infrastructure, captured files, manifests, and reports are stored in your configured workspace directory (<code>WEBREBUILDER_WORKSPACES_DIR</code>). Sensitive headers, cookies, and bearer tokens are redacted before writing <code>api-map.json</code> or <code>audit-log.jsonl</code>.</p>
+        <h2>Retention &amp; Deletion</h2>
+        <p>RebuildWeb does not currently operate a hosted multi-tenant SaaS. On self-hosted instances, you retain full control over workspace files and can permanently delete any capture workspace immediately via <code>DELETE /v1/captures/:id</code> or by removing the directory from disk.</p>
       </div>
     </section>
     `
